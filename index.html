@@ -41,6 +41,19 @@
               <span aria-hidden="true">&#8594;</span>
             </button>
           </li>
+          <li>
+            <button
+              class="daily-update-trigger"
+              type="button"
+              aria-haspopup="dialog"
+              aria-controls="december-1-dialog"
+              data-dialog-trigger
+              data-update-date="2026-12-01"
+            >
+              <span>1st of December</span>
+              <span aria-hidden="true">&#8594;</span>
+            </button>
+          </li>
         </ul>
       </nav>
     </aside>
@@ -176,6 +189,29 @@
           Actions for tasks where exact reproducibility doesn&rsquo;t matter, such as triaging
           issues, drafting documentation, researching dependencies, or proposing code
           improvements for human review.
+        </p>
+      </article>
+    </dialog>
+
+    <dialog
+      class="daily-update-dialog"
+      id="december-1-dialog"
+      aria-labelledby="december-1-question"
+      aria-describedby="december-1-answer"
+      data-update-date="2026-12-01"
+    >
+      <article class="daily-update-dialog-content">
+        <header class="daily-update-dialog-header">
+          <p>Daily Update / 1st of December</p>
+          <form method="dialog">
+            <button class="dialog-close" type="submit" aria-label="Close dialog" title="Close dialog">
+              <span aria-hidden="true">&#10005;</span>
+            </button>
+          </form>
+        </header>
+        <h2 id="december-1-question">Daily update complete</h2>
+        <p id="december-1-answer">
+          The daily update ran successfully for 2026-12-01 (UTC).
         </p>
       </article>
     </dialog>
