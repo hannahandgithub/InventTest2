@@ -47,8 +47,8 @@
               type="button"
               aria-haspopup="dialog"
               aria-controls="december-1-dialog"
-              data-dialog-trigger
               data-update-date="2026-12-01"
+              data-dialog-trigger
             >
               <span>1st of December</span>
               <span aria-hidden="true">&#8594;</span>
@@ -196,9 +196,9 @@
     <dialog
       class="daily-update-dialog"
       id="december-1-dialog"
+      data-update-date="2026-12-01"
       aria-labelledby="december-1-question"
       aria-describedby="december-1-answer"
-      data-update-date="2026-12-01"
     >
       <article class="daily-update-dialog-content">
         <header class="daily-update-dialog-header">
@@ -209,9 +209,18 @@
             </button>
           </form>
         </header>
-        <h2 id="december-1-question">Daily update complete</h2>
+        <h2 id="december-1-question">What&rsquo;s the difference between agentic workflows and regular GitHub Actions workflows?</h2>
         <p id="december-1-answer">
-          The daily update ran successfully for 2026-12-01 (UTC).
+          Regular GitHub Actions workflows define deterministic steps in YAML. Agentic
+          workflows add an AI agent that interprets natural-language Markdown instructions and
+          calls configured tools, while YAML frontmatter still sets the triggers, permissions,
+          AI engine, network access, and safe outputs.
+          <a
+            href="https://github.github.com/gh-aw/reference/faq/#whats-the-difference-between-agentic-workflows-and-regular-github-actions-workflows"
+            target="_blank"
+            rel="noreferrer"
+            >Read the FAQ</a
+          >
         </p>
       </article>
     </dialog>
