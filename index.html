@@ -54,6 +54,19 @@
               <span aria-hidden="true">&#8594;</span>
             </button>
           </li>
+          <li>
+            <button
+              class="daily-update-trigger"
+              type="button"
+              aria-haspopup="dialog"
+              aria-controls="december-4-dialog"
+              data-update-date="2026-12-04"
+              data-dialog-trigger
+            >
+              <span>4th of December</span>
+              <span aria-hidden="true">&#8594;</span>
+            </button>
+          </li>
         </ul>
       </nav>
     </aside>
@@ -222,6 +235,27 @@
             >Read the FAQ</a
           >
         </p>
+      </article>
+    </dialog>
+
+    <dialog
+      class="daily-update-dialog"
+      id="december-4-dialog"
+      data-update-date="2026-12-04"
+      aria-labelledby="december-4-question"
+      aria-describedby="december-4-answer"
+    >
+      <article class="daily-update-dialog-content">
+        <header class="daily-update-dialog-header">
+          <p>Daily Update / 4th of December</p>
+          <form method="dialog">
+            <button class="dialog-close" type="submit" aria-label="Close dialog" title="Close dialog">
+              <span aria-hidden="true">&#10005;</span>
+            </button>
+          </form>
+        </header>
+        <h2 id="december-4-question">Daily update complete</h2>
+        <p id="december-4-answer">The daily update ran for 2026-12-04 (UTC).</p>
       </article>
     </dialog>
 
