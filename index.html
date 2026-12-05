@@ -54,6 +54,19 @@
               <span aria-hidden="true">&#8594;</span>
             </button>
           </li>
+          <li>
+            <button
+              class="daily-update-trigger"
+              type="button"
+              aria-haspopup="dialog"
+              aria-controls="december-5-dialog"
+              data-update-date="2026-12-05"
+              data-dialog-trigger
+            >
+              <span>5th of December</span>
+              <span aria-hidden="true">&#8594;</span>
+            </button>
+          </li>
         </ul>
       </nav>
     </aside>
@@ -217,6 +230,37 @@
           AI engine, network access, and safe outputs.
           <a
             href="https://github.github.com/gh-aw/reference/faq/#whats-the-difference-between-agentic-workflows-and-regular-github-actions-workflows"
+            target="_blank"
+            rel="noreferrer"
+            >Read the FAQ</a
+          >
+        </p>
+      </article>
+    </dialog>
+
+    <dialog
+      class="daily-update-dialog"
+      id="december-5-dialog"
+      data-update-date="2026-12-05"
+      aria-labelledby="december-5-question"
+      aria-describedby="december-5-answer"
+    >
+      <article class="daily-update-dialog-content">
+        <header class="daily-update-dialog-header">
+          <p>Daily Update / 5th of December</p>
+          <form method="dialog">
+            <button class="dialog-close" type="submit" aria-label="Close dialog" title="Close dialog">
+              <span aria-hidden="true">&#10005;</span>
+            </button>
+          </form>
+        </header>
+        <h2 id="december-5-question">What&rsquo;s the difference between agentic workflows and just running a coding agent in GitHub Actions?</h2>
+        <p id="december-5-answer">
+          A standard Actions workflow can run a coding agent directly. Agentic workflows
+          build on that with a structured Markdown format, configurable security defaults,
+          predefined GitHub tools, and a common way to select AI engines.
+          <a
+            href="https://github.github.com/gh-aw/reference/faq/#whats-the-difference-between-agentic-workflows-and-just-running-a-coding-agent-in-github-actions"
             target="_blank"
             rel="noreferrer"
             >Read the FAQ</a
