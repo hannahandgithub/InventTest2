@@ -54,6 +54,19 @@
               <span aria-hidden="true">&#8594;</span>
             </button>
           </li>
+          <li>
+            <button
+              class="daily-update-trigger"
+              type="button"
+              aria-haspopup="dialog"
+              aria-controls="december-19-dialog"
+              data-update-date="2026-12-19"
+              data-dialog-trigger
+            >
+              <span>19th of December</span>
+              <span aria-hidden="true">&#8594;</span>
+            </button>
+          </li>
         </ul>
       </nav>
     </aside>
@@ -217,6 +230,39 @@
           AI engine, network access, and safe outputs.
           <a
             href="https://github.github.com/gh-aw/reference/faq/#whats-the-difference-between-agentic-workflows-and-regular-github-actions-workflows"
+            target="_blank"
+            rel="noreferrer"
+            >Read the FAQ</a
+          >
+        </p>
+      </article>
+    </dialog>
+
+    <dialog
+      class="daily-update-dialog"
+      id="december-19-dialog"
+      data-update-date="2026-12-19"
+      aria-labelledby="december-19-question"
+      aria-describedby="december-19-answer"
+    >
+      <article class="daily-update-dialog-content">
+        <header class="daily-update-dialog-header">
+          <p>Daily Update / 19th of December</p>
+          <form method="dialog">
+            <button class="dialog-close" type="submit" aria-label="Close dialog" title="Close dialog">
+              <span aria-hidden="true">&#10005;</span>
+            </button>
+          </form>
+        </header>
+        <h2 id="december-19-question">What is GitHub Agentic Workflows?</h2>
+        <p id="december-19-answer">
+          It lets developers define AI-powered repository automation and run AI agents through
+          GitHub Actions. Authors write Markdown instructions with YAML frontmatter, and
+          <code>gh aw compile</code> generates the <code>.lock.yml</code> GitHub Actions
+          workflow. Built-in AI engines include GitHub Copilot, Claude Code, OpenAI Codex,
+          Google Gemini, and Pi.
+          <a
+            href="https://github.github.com/gh-aw/reference/faq/#what-is-github-agentic-workflows"
             target="_blank"
             rel="noreferrer"
             >Read the FAQ</a
